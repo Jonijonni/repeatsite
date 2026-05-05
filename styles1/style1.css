@@ -1,0 +1,251 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0px;
+}
+
+.head {
+    max-width: 1000px;
+}
+
+.logo {
+    height: 80px;
+    margin-left: 40px;
+    margin-right: 30px;
+}
+
+.header_nav {
+    display: flex;
+}
+
+.head-list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.header_list_link {
+    display: flex;
+    align-items: center;
+    color: black;
+    font-family: Montserrat, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.stream {
+    color: black;
+    font-family: Montserrat, sans-serif;
+    font-size: 6px;
+    font-weight: 600;
+    margin-left: 7px;
+    transform: scale(2, 1);
+}
+
+.right-side {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-right: 60px;
+}
+
+.sociallinks {
+    display: flex;
+    gap: 15px;
+}
+
+.sociallink {
+    max-height: 30px;
+}
+
+.gallery {
+    display: block;
+    margin-inline: auto;
+    max-width: 1200px;
+    margin-top: 90px;
+    margin-bottom: 135px;
+}
+
+.cardholder {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-items: center;
+    row-gap: 90px;
+}
+
+.card {
+    margin: 10px 0px;
+    align-items: center;
+}
+
+.itemimg {
+    position: relative;
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: pointer;
+}
+
+.imaje_item {
+    width: 360px;
+    height: 500px;
+    object-fit: cover;
+    background-repeat: no-repeat;
+}
+
+.iconcircle {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    padding: 10px;
+    border-radius: 100%;
+    margin-inline: auto;
+}
+
+.like {
+    width: 22px;
+    margin-inline: auto;
+    transition: transform 0.3s ease;
+}
+
+.like:hover {
+    transform: scale(1.2);
+}
+
+.noteh {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 10px;
+    left: 10px;
+    background-color: rgb(0, 0, 0);
+    width: 80px;
+    height: 20px;
+    padding: 10px, 0px;
+    margin-inline: auto;
+}
+
+.note {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-family: roboto, sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.cardtext {
+    display: block;
+    justify-items: center;
+    padding: 27px 0px;
+}
+
+.clothname {
+    max-width: 300px;
+    text-align: center;
+    color: black;
+    font-family: Montserrat, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 27px;
+    cursor: pointer;
+}
+
+.pricel {
+    margin-top: 12px;
+}
+
+.price {
+    max-width: 300px;
+    text-align: center;
+    color: black;
+    font-family: Montserrat, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.installment {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    justify-items: center;
+    align-items: center;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    margin: 5px 0px;
+    background-color: rgb(245, 247, 249);
+    cursor: pointer;
+}
+
+.installment:hover {
+    background-color: rgb(216, 225, 234);
+}
+
+
+.logodoly {
+    padding: 2px;
+    text-align: center;
+}
+
+.insdoly {
+    text-align: center;
+    background-size: auto;
+    color: black;
+    font-family: Roboto, sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: normal;
+}
+
+.footerholder {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 30px;
+    padding-bottom: 15px;
+    background-color: black;
+}
+
+.gzh-logo {
+    width: 299px;
+}
+
+.linksinfo {
+    padding-top: 22px;
+    padding-bottom: 6px;
+    text-align: center;
+    line-height: 26px;
+}
+
+.info {
+    color: white;
+    font-family: Montserrat, sans-serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.infoliks {
+    color: darkgreen;
+}
